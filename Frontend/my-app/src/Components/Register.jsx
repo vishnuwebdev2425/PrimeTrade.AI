@@ -69,6 +69,7 @@ const Register=()=>{
     }
     const finalfunction =async (e) => {
       e.preventDefault(); 
+      console.log(registerdata)
       
       const requestedurl=`${API}/register`;
       const options={
@@ -83,6 +84,8 @@ const Register=()=>{
       const data=await response.json()
       if(response.ok===true){
         navigationfunction()
+      }else{
+        alert("Invalid Crendentials")
       }
 
       

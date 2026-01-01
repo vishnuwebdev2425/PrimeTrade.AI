@@ -1,16 +1,23 @@
-# React + Vite
+# Frontend - MERN Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Description
+This is the frontend React/Vite app for the Task Manager MERN app.
+It communicates with the backend API to perform CRUD operations and handle user authentication.
 
-Currently, two official plugins are available:
+## Technologies
+- React.js / Vite
+- TailwindCSS
+- Fetch API
+- JWT Authentication
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## Frontend Pages / Routes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Route           | Description                             | Notes                     |
+|-----------------|-----------------------------------------|---------------------------|
+| `/`             | Home / Landing page                     | Redirects to login if not authenticated |
+| `/login`        | User Login                               | Sends request to `/api/user/signin` |
+| `/signup`       | User Registration                        | Sends request to `/api/user/signup` |
+| `/dashboard`    | User Dashboard                           | Protected route; shows tasks and profile |
+| `/tasks`        | Tasks page                               | CRUD operations for tasks |
+| `/profile`      | User Profile                             | Fetch/update user profile from `/api/userdetails` |
