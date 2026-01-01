@@ -21,3 +21,4 @@ It communicates with the backend API to perform CRUD operations and handle user 
 | `/dashboard`    | User Dashboard                           | Protected route; shows tasks and profile |
 | `/tasks`        | Tasks page                               | CRUD operations for tasks |
 | `/profile`      | User Profile                             | Fetch/update user profile from `/api/userdetails` |
+This Is About Frontend
